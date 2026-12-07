@@ -6,41 +6,54 @@
 <title>Freedom for Real</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Arial, sans-serif; background: #111; color: #f4f4f4; line-height: 1.6; text-align: center; }
-  section, header, footer { max-width: 700px; margin: 0 auto; padding: 36px 20px; }
-  img { max-width: 100%; height: auto; }
-  h1, h2 { color: #d4af37; line-height: 1.2; margin-bottom: 14px; }
-  .button { display: inline-block; background: #d4af37; color: #111; padding: 12px 22px; margin: 6px; border-radius: 6px; font-weight: bold; text-decoration: none; }
-  footer { font-size: 14px; color: #aaa; }
+  html { scroll-behavior: smooth; }
+  body { font-family: -apple-system, Arial, sans-serif; background: #0d0d0d; color: #f4f4f4; line-height: 1.6; text-align: center; }
+  nav { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; padding: 14px; background: #000; border-bottom: 1px solid #d4af37; }
+  nav a { color: #f4f4f4; text-decoration: none; font-weight: bold; font-size: 15px; }
+  header { padding: 36px 20px 48px; background: linear-gradient(#000, #1f1a0b); }
+  video { max-width: 100%; width: 600px; }
+  h1 { font-size: 34px; line-height: 1.2; max-width: 700px; margin: 20px auto; }
+  h2 { color: #d4af37; margin-bottom: 12px; }
+  .card { max-width: 660px; margin: 24px auto; width: calc(100% - 32px); padding: 30px 22px; background: #181818; border: 1px solid #332d1a; border-radius: 16px; scroll-margin-top: 70px; }
+  .button { display: inline-block; background: #d4af37; color: #111; padding: 13px 28px; margin: 8px; border-radius: 30px; font-weight: bold; text-decoration: none; }
+  .social img { width: 70px; height: 70px; border-radius: 16px; margin: 10px; }
+  footer { padding: 30px 20px; font-size: 14px; color: #aaa; }
 </style>
 </head>
 <body>
+<nav>
+  <a href="#mission">Mission</a>
+  <a href="#follow">Follow</a>
+  <a href="#contact">Contact</a>
+</nav>
+
 <header>
-  <video src="logo.mp4" autoplay muted playsinline aria-label="Freedom for Real logo" style="max-width:100%"></video>
+  <video src="logo.mp4" autoplay muted playsinline aria-label="Freedom for Real logo"></video>
   <h1>Come home. Stay home. Build a stable life.</h1>
+  <a class="button" href="#contact">Reach Out</a>
 </header>
 
-<section>
+<section class="card" id="mission">
   <h2>Our Mission</h2>
   <p>Freedom for Real exists to help people who have been incarcerated come home, stay home, and build a stable life.</p>
 </section>
 
-<section>
+<section class="card">
   <h2>Always Free</h2>
   <p>Everything we offer to people re-entering society is free.</p>
 </section>
 
-<section>
+<section class="card">
   <h2>Where We're Headed</h2>
   <p>Our long-term goal is to reduce recidivism and become the first place families think of when someone they love is coming home.</p>
 </section>
-<section>
+<section class="card" id="follow">
   <h2>Follow Along</h2>
   <a href="https://youtube.com/@freedomforreal"><img src="youtube.png" alt="YouTube" style="width:70px; height:70px; border-radius:16px; margin:10px"></a>
   <a href="https://www.tiktok.com/@freedomforreal101"><img src="tiktok.png" alt="TikTok" style="width:70px; height:70px; border-radius:16px; margin:10px"></a>
 </section>
 
-<section>
+<section class="card" id="contact">
   <h2>Contact Us</h2>
   <p>Coming home, or have a loved one who is? Reach out.</p>
   <a class="button" href="mailto:Freedomforreal1@gmail.com">Email Us</a>
