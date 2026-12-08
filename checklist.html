@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Week Home | Freedom for Real</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, Arial, sans-serif; background: #0d0d0d; color: #f4f4f4; line-height: 1.6; padding: 24px 16px; }
+  main { max-width: 660px; margin: 0 auto; }
+  h1 { text-align: center; font-size: 30px; margin: 20px 0 8px; }
+  h2 { color: #d4af37; margin-bottom: 8px; }
+  a { color: #d4af37; }
+  .intro { text-align: center; }
+  .card { margin-top: 20px; padding: 22px; background: #181818; border: 1px solid #332d1a; border-radius: 16px; }
+  label { display: flex; gap: 12px; padding: 10px 0; }
+  input { width: 22px; height: 22px; flex-shrink: 0; accent-color: #d4af37; }
+</style>
+</head>
+<body>
+<main>
+<a href="index.html">← Back to home</a>
+<h1>First Week Home</h1>
+<p class="intro">One step at a time. Always follow your own release papers first.</p>
+
+<section class="card">
+  <h2>Day 1</h2>
+  <label><input type="checkbox">Check in with parole or probation as your release papers instruct</label>
+  <label><input type="checkbox">Make sure you have a safe place to sleep</label>
+  <label><input type="checkbox">Handle any medications or urgent health needs</label>
+</section>
+
+<section class="card">
+  <h2>Days 2–3</h2>
+  <label><input type="checkbox">Check for your birth certificate, Social Security card and state ID, and start on any that are missing</label>
+  <label><input type="checkbox">Get a phone and set up an email address</label>
+  <label><input type="checkbox">Apply for food or health benefits you may qualify for</label>
+  <label><input type="checkbox">Figure out your transportation</label>
+</section>
+
+<section class="card">
+  <h2>Days 4–7</h2>
+  <label><input type="checkbox">Make a simple resume</label>
+  <label><input type="checkbox">Visit a workforce center and look for second-chance employers</label>
+  <label><input type="checkbox">Find a counselor or support group</label>
+  <label><input type="checkbox">Plan your week: appointments, deadlines and one personal goal</label>
+</section>
+<section class="card">
+  <h2>Texas Help</h2>
+  <p><a href="https://www.211texas.org">2-1-1 Texas</a>: dial 2-1-1 or 877-541-7905</p>
+  <p><a href="https://www.yourtexasbenefits.com">Your Texas Benefits</a>: food and health benefits</p>
+  <p><a href="https://www.workintexas.com">WorkInTexas</a>: job search</p>
+  <p><a href="https://tdcj.texas.gov/divisions/rrd/reentry_program.html">TDCJ Reentry Program</a>: ID and job help</p>
+</section>
+</main>
+<script>
+  document.querySelectorAll('input').forEach((box, i) => {
+    try {
+      box.checked = localStorage.getItem('step' + i) === '1';
+      box.onchange = () => localStorage.setItem('step' + i, box.checked ? '1' : '0');
+    } catch (e) {}
+  });
+</script>
+</body>
+</html>
