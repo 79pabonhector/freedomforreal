@@ -61,5 +61,13 @@
 </section>
 
 <footer>Freedom for Real</footer>
+<script>
+  const logo = document.querySelector('video');
+  new IntersectionObserver(([entry]) => {
+    if (entry.isIntersecting && !logo.ended) {
+      logo.play().catch(() => {});
+    }
+  }).observe(logo);
+</script>
 </body>
 </html>
