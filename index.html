@@ -32,6 +32,25 @@
   <h1>Come home. Stay home. Build a stable life.</h1>
   <a class="button" href="#contact">Reach Out</a>
 </header>
+ 
+<section class="card">
+  <h2>Texas Help</h2>
+  <p><a href="https://www.211texas.org">2-1-1 Texas</a>: dial 2-1-1 or 877-541-7905</p>
+  <p><a href="https://www.yourtexasbenefits.com">Your Texas Benefits</a>: food and health benefits</p>
+  <p><a href="https://www.workintexas.com">WorkInTexas</a>: job search</p>
+  <p><a href="https://tdcj.texas.gov/divisions/rrd/reentry_program.html">TDCJ Reentry Program</a>: ID and job help</p>
+</section>
+</main>
+<script>
+  document.querySelectorAll('input').forEach((box, i) => {
+    try {
+      box.checked = localStorage.getItem('step' + i) === '1';
+      box.onchange = () => localStorage.setItem('step' + i, box.checked ? '1' : '0');
+    } catch (e) {}
+  });
+</script>
+</body>
+</html>
 
 <section class="card" id="mission">
   <h2>Our Mission</h2>
